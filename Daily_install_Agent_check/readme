@@ -1,0 +1,3 @@
+어댑티브 카드의 필요부분을 드래그 후 복사한 뒤 파워셀에서 실행
+# 예시 (절대경로)
+python "E:\설치현황\adaptivecard_convert.py"
