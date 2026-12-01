@@ -1,9 +1,57 @@
-안녕하세요.
+[root@ovxbmwdbo1 SSR]# /opt/TrendMicro/EndpointBasecamp/bin/tmxbc uninstall
+Verifying root access... Done.
+All sensor processes are not running.
+Endpoint Sensor does not exist on the endpoint. Uninstallation process will continue.
+Uninstalling Endpoint Basecamp...
+Checking network connection. This might take some time....Done.
+Uninstalling Endpoint Basecamp... Agent uninstallation completed successfully.
+[root@ovxbmwdbo1 SSR]# rpm -ev ds_agent
+error: package ds_agent is not installed
+[root@ovxbmwdbo1 SSR]# rpm -ev vls_agent
+error: package vls_agent is not installed
+[root@ovxbmwdbo1 SSR]# service ds_agent status
+Redirecting to /bin/systemctl status ds_agent.service
+● ds_agent.service - Trend Micro Deep Security Agent
+   Loaded: loaded (/usr/lib/systemd/system/ds_agent.service; enabled; vendor preset: disabled)
+   Active: active (running) since Tue 2026-12-01 10:48:43 KST; 8min ago
+ Main PID: 12838 (ds_agent)
+   CGroup: /system.slice/ds_agent.service
+           ├─12838 /opt/ds_agent/ds_agent -w /var/opt/ds_agent -b -i -e /opt/ds_agent/ext
+           ├─12839 /opt/ds_agent/ds_agent -w /var/opt/ds_agent -b -i -e /opt/ds_agent/ext
+           ├─13252 /opt/ds_agent/ds_am -g ../diag -v 5 -d /var/opt/ds_agent/am -P 1 -R
+           ├─13268 /opt/ds_agent/ds_am -g ../diag -v 5 -d /var/opt/ds_agent/am -P 1 -R
+           ├─13375 /opt/ds_agent/netagent/tm_netagent --metrics-file /var/opt/ds_agent/netagent/metrics.json --log-folder /var/opt/ds_agent/netagent/logs --ptn-folder /opt/ds_agent/netagent/pattern --jat-fol...
+           └─13385 /opt/ds_agent/netagent/tm_netagent --metrics-file /var/opt/ds_agent/netagent/metrics.json --log-folder /var/opt/ds_agent/netagent/logs --ptn-folder /opt/ds_agent/netagent/pattern --jat-fol...
 
-전달해주신 진단 패키지 확인 결과, 말씀하신 Anti-Malware 관련 패턴 읽기 오류가 반복적으로 발생하는 것을 확인하였습니다.
+Dec 01 10:48:42 ovxbmwdbo1 systemd[1]: Starting Trend Micro Deep Security Agent...
+Dec 01 10:48:43 ovxbmwdbo1 ds_agent.init[12817]: Starting ds_agent: [  OK  ]
+Dec 01 10:48:43 ovxbmwdbo1 systemd[1]: Started Trend Micro Deep Security Agent.
+[root@ovxbmwdbo1 SSR]# service ds_agent status
+Redirecting to /bin/systemctl status ds_agent.service
+● ds_agent.service - Trend Micro Deep Security Agent
+   Loaded: loaded (/usr/lib/systemd/system/ds_agent.service; enabled; vendor preset: disabled)
+   Active: active (running) since Tue 2026-12-01 10:48:43 KST; 8min ago
+ Main PID: 12838 (ds_agent)
+   CGroup: /system.slice/ds_agent.service
+           ├─12838 /opt/ds_agent/ds_agent -w /var/opt/ds_agent -b -i -e /opt/ds_agent/ext
+           ├─12839 /opt/ds_agent/ds_agent -w /var/opt/ds_agent -b -i -e /opt/ds_agent/ext
+           ├─13252 /opt/ds_agent/ds_am -g ../diag -v 5 -d /var/opt/ds_agent/am -P 1 -R
+           ├─13268 /opt/ds_agent/ds_am -g ../diag -v 5 -d /var/opt/ds_agent/am -P 1 -R
+           ├─13375 /opt/ds_agent/netagent/tm_netagent --metrics-file /var/opt/ds_agent/netagent/metrics.json --log-folder /var/opt/ds_agent/netagent/logs --ptn-folder /opt/ds_agent/netagent/pattern --jat-fol...
+           └─13385 /opt/ds_agent/netagent/tm_netagent --metrics-file /var/opt/ds_agent/netagent/metrics.json --log-folder /var/opt/ds_agent/netagent/logs --ptn-folder /opt/ds_agent/netagent/pattern --jat-fol...
 
-다만 Agent 통신 및 정책 전송은 정상적으로 이루어지고 있으며, 금일 03시 12분경 Anti-Malware 패턴 업데이트 성공 이력과 Virus Pattern 버전 정보도 확인됩니다.
+Dec 01 10:48:42 ovxbmwdbo1 systemd[1]: Starting Trend Micro Deep Security Agent...
+Dec 01 10:48:43 ovxbmwdbo1 ds_agent.init[12817]: Starting ds_agent: [  OK  ]
+Dec 01 10:48:43 ovxbmwdbo1 systemd[1]: Started Trend Micro Deep Security Agent.
+[root@ovxbmwdbo1 SSR]# service vls_agent status
+Redirecting to /bin/systemctl status vls_agent.service
+● vls_agent.service
+   Loaded: not-found (Reason: No such file or directory)
+   Active: failed (Result: exit-code) since Sat 2026-11-14 14:34:14 KST; 2 weeks 2 days ago
+ Main PID: 1787 (code=exited, status=2)
 
-이에 따라 해당 오류를 패턴 및 정책 동기화 실패에 따른 Agent 미연동의 직접적인 원인으로 판단하기는 어려운 상황입니다.
+Warning: Journal has been rotated since unit was started. Log output is incomplete or unavailable.
+[root@ovxbmwdbo1 SSR]# rpm -qa | grep ds_agent
+[root@ovxbmwdbo1 SSR]# rpm -qa | grep vls_agent
 
-반복적으로 발생하는 패턴 읽기 오류와 콘솔 표시 상태 간의 연관성에 대해서는 추가 기술 검토가 필요할 것으로 보입니다.
+ 
