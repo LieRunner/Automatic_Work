@@ -1,2 +1,2 @@
-
-TEAMS_WEBHOOK_URL="발급받은_웹훅_URL"
+dm_am 로그 확인해보니 바이러스 패턴 파일(tmbmf.ptn.local) 로드가 계속 실패하고 있습니다(VSReadVirusPattern failed: ret=-2, stat ... No such file or directory).
+Basecamp 등록(.identity)은 됐지만 Anti-Malware 패턴/정책 동기화가 안 된 것으로 보이며, 이것 때문에 관리 콘솔에서 정상 Agent로 조회가 안 되는 것 같습니다. 확인 부탁드립니다.
