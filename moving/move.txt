@@ -1,18 +1,8 @@
-안녕하세요.
-
-서버 EDR 콘솔 기능 수행 지연과 관련하여 Case Open을 요청드립니다.
-
-최근 TrendAI Vision One 콘솔에서 아래 기능 사용 시 작업 요청부터 완료까지의 소요 시간이 이전 대비 증가하는 현상이 확인되고 있습니다.
-
-- Run Remote Custom Script
-- Collect File
-
-운영 과정에서도 해당 기능의 수행 지연을 확인한 바 있으며, 금일 고객사에서도 동일한 현상에 대한 원인 확인 및 Case 진행을 요청하였습니다.
-
-이에 해당 기능의 수행 지연 원인 및 개선 방안에 대해 제조사 기술지원 Case Open을 요청드립니다.
-
-Case 진행 시 추가로 필요한 자료가 있다면 말씀 부탁드립니다.
-
-감사합니다.
-
-[서버 EDR] Response Actions 기능 수행 지연 관련 Case Open 요청
+OS 로그
+-> last -x(시스템 재부팅 이력)
+-> /var/crash(충돌 이력)
+H/W 로그
+-> HPE iLO의 IML 및 Active Health System 로그
+/var/log/pcp(서버 성능로그)
+추가로 
+systemctl enable --now kdump
