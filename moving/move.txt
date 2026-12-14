@@ -1,5 +1,23 @@
-2026-12-14 08:01:02,393 INFO Report period: 2026-12-13T00:00:00+09:00 to 2026-12-14T00:00:00+09:00
-2026-12-14 08:01:02,394 WARNING TLS certificate verification is disabled. Token exposure risk.
-2026-12-14 08:01:19,757 INFO AM page=1 progress=2 fetched=5000 total=5000
-2026-12-14 08:01:37,103 INFO AM page=2 progress=4 fetched=5000 total=10000
-2026-12-14 08:01:42,338 ERROR Report failed: API request failed: HTTP 400.
+오창혁 과장님, 안녕하세요.
+시큐어코퍼 이승빈입니다.
+
+현재 안휘 책임님 요청으로 서버 EDR 예외처리 리스트를 정리하고 있습니다.
+
+정리 과정에서 아래 Process 예외처리 항목에 대한 상세 사유 및 적용 이력이 확인되지 않아 문의드립니다.
+
+**■ 확인 대상**
+- /usr/sbin/nginx
+- /usr/sbin/httpd
+- /usr/sbin/apache2
+
+**■ 확인 요청 사항**
+- 예외처리 적용 사유
+- 예외처리 적용 일자
+- 예외처리 작업 담당자
+
+기존 예외처리 이력을 파악하고 리스트를 정리하기 위한 목적이오니, 확인 가능한 범위 내에서 회신 부탁드립니다.
+
+바쁘신 와중에 협조해 주셔서 감사합니다.
+
+감사합니다.
+이승빈 드림.
