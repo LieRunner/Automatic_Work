@@ -1,1 +1,5 @@
-'-
+[INFO] Teams Adaptive Card 전송 시작
+[INFO] 대상 보고서: LG유플러스_시간별_설치현황_202612171656.xlsx
+/usr/local/lib/python3.9/site-packages/urllib3/connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host '2904cc3652e5e8219318580d0a2e38.80.environment.api.powerplatform.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+[ERROR] Teams 전송 실패: HTTP 401
