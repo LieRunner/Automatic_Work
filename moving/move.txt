@@ -1,23 +1,4 @@
-오창혁 과장님, 안녕하세요.
-시큐어코퍼 이승빈입니다.
-
-현재 안휘 책임님 요청으로 서버 EDR 예외처리 리스트를 정리하고 있습니다.
-
-정리 과정에서 아래 Process 예외처리 항목에 대한 상세 사유 및 적용 이력이 확인되지 않아 문의드립니다.
-
-**■ 확인 대상**
-- /usr/sbin/nginx
-- /usr/sbin/httpd
-- /usr/sbin/apache2
-
-**■ 확인 요청 사항**
-- 예외처리 적용 사유
-- 예외처리 적용 일자
-- 예외처리 작업 담당자
-
-기존 예외처리 이력을 파악하고 리스트를 정리하기 위한 목적이오니, 확인 가능한 범위 내에서 회신 부탁드립니다.
-
-바쁘신 와중에 협조해 주셔서 감사합니다.
-
-감사합니다.
-이승빈 드림.
+[root@LPC-BYH123-507N ~]# sh /mnt/c/Users/byh123/Desktop/스크립트/report/ServerEDR_TrendAI_Automate_Report/ServerEDR_TrendAI_Automate_Report/script/RUN_VisionOne_Script.sh
+/mnt/c/Users/byh123/Desktop/스크립트/report/ServerEDR_TrendAI_Automate_Report/ServerEDR_TrendAI_Automate_Report/script/RUN_VisionOne_Script.sh: line 2: $'\r': command not found
+/mnt/c/Users/byh123/Desktop/스크립트/report/ServerEDR_TrendAI_Automate_Report/ServerEDR_TrendAI_Automate_Report/script/: invalid optionript.sh: line 3: set: -
+set: usage: set [-abefhkmnptuvxBCHP] [-o option-name] [--] [arg ...]
