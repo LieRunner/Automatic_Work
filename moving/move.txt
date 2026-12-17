@@ -1,4 +1,1 @@
-[root@LPC-BYH123-507N ~]# sh /mnt/c/Users/byh123/Desktop/스크립트/report/ServerEDR_TrendAI_Automate_Report/ServerEDR_TrendAI_Automate_Report/script/RUN_VisionOne_Script.sh
-/mnt/c/Users/byh123/Desktop/스크립트/report/ServerEDR_TrendAI_Automate_Report/ServerEDR_TrendAI_Automate_Report/script/RUN_VisionOne_Script.sh: line 2: $'\r': command not found
-/mnt/c/Users/byh123/Desktop/스크립트/report/ServerEDR_TrendAI_Automate_Report/ServerEDR_TrendAI_Automate_Report/script/: invalid optionript.sh: line 3: set: -
-set: usage: set [-abefhkmnptuvxBCHP] [-o option-name] [--] [arg ...]
+'-
